@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ann1e</title>
+<meta name="description" content="Annie 的小站 — Data Science @ University of Sydney">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(160deg, #fdf6f8 0%, #f3eef7 55%, #eaf2f8 100%);
+    color: #3d3a45;
+    padding: 24px;
+  }
+  .card {
+    text-align: center;
+    max-width: 520px;
+    width: 100%;
+    background: rgba(255,255,255,.72);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 28px;
+    padding: 52px 36px 44px;
+    box-shadow: 0 18px 50px rgba(120,100,140,.16);
+  }
+  .dust {
+    width: 108px; height: 96px;
+    margin: 0 auto 8px;
+    position: relative;
+    animation: float 3.6s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-9px); }
+  }
+  .dust .body {
+    position: absolute; inset: 14px 4px 0 4px;
+    background: radial-gradient(circle at 35% 30%, #d8d5dd, #a9a4b3 70%, #948ea1);
+    border-radius: 52% 48% 46% 54% / 58% 60% 42% 44%;
+    box-shadow: inset -8px -10px 18px rgba(90,80,110,.25), inset 8px 10px 16px rgba(255,255,255,.55);
+  }
+  .dust .bow {
+    position: absolute; top: 0; right: 12px;
+    width: 34px; height: 22px;
+    transform: rotate(14deg);
+  }
+  .dust .bow::before, .dust .bow::after {
+    content: ""; position: absolute; top: 2px;
+    width: 16px; height: 18px;
+    background: #f6a8c1;
+    border-radius: 60% 40% 60% 40%;
+  }
+  .dust .bow::before { left: 0; transform: rotate(-24deg); }
+  .dust .bow::after { right: 0; transform: rotate(24deg) scaleX(-1); }
+  .dust .bow i {
+    position: absolute; left: 50%; top: 50%;
+    width: 9px; height: 9px; margin: -4.5px;
+    background: #ef7fa5; border-radius: 50%;
+  }
+  .dust .eye {
+    position: absolute; top: 52px;
+    width: 8px; height: 11px;
+    background: #38343f; border-radius: 50%;
+  }
+  .dust .eye.l { left: 36px; }
+  .dust .eye.r { right: 36px; }
+  .dust .mouth {
+    position: absolute; left: 50%; top: 66px;
+    width: 14px; height: 8px; margin-left: -7px;
+    border-bottom: 2.5px solid #38343f;
+    border-radius: 0 0 14px 14px;
+  }
+  .dust .cheek {
+    position: absolute; top: 64px;
+    width: 15px; height: 9px;
+    background: rgba(246,168,193,.75);
+    border-radius: 50%;
+  }
+  .dust .cheek.l { left: 18px; }
+  .dust .cheek.r { right: 18px; }
+  h1 {
+    font-size: 40px;
+    letter-spacing: .5px;
+    margin-top: 14px;
+    font-weight: 700;
+  }
+  h1 .one { color: #ef7fa5; }
+  .tagline {
+    margin-top: 12px;
+    font-size: 16.5px;
+    line-height: 1.75;
+    color: #6a6577;
+  }
+  .chips {
+    margin-top: 26px;
+    display: flex; flex-wrap: wrap; gap: 9px;
+    justify-content: center;
+  }
+  .chip {
+    font-size: 13.5px;
+    padding: 7px 15px;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid #eee3ec;
+    color: #7a7288;
+  }
+  .foot {
+    margin-top: 34px;
+    font-size: 13px;
+    color: #a49db2;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="dust" aria-hidden="true">
+      <div class="body"></div>
+      <div class="bow"><i></i></div>
+      <div class="eye l"></div>
+      <div class="eye r"></div>
+      <div class="cheek l"></div>
+      <div class="cheek r"></div>
+      <div class="mouth"></div>
+    </div>
+    <h1>ann<span class="one">1</span>e</h1>
+    <p class="tagline">你好，我是 Annie。<br>在悉尼读 Data Science，这里是我的小站。</p>
+    <div class="chips">
+      <span class="chip">📊 Data Science</span>
+      <span class="chip">🎓 University of Sydney</span>
+      <span class="chip">📷 拍照</span>
+      <span class="chip">🍦 Gelato</span>
+    </div>
+    <p class="foot">ann1e.loc.cc · 慢慢装修中</p>
+  </main>
+</body>
+</html>
